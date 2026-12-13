@@ -1,0 +1,10 @@
+# Screenshot files
+*.png
+*.jpg
+*.jpeg
+
+# macOS system files
+.DS_Store
+
+# Screenshots directory
+screenshots/
